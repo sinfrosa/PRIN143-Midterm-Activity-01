@@ -1,0 +1,19 @@
+{
+  "Student": {
+    "StudentName": [
+      "Juliana Marie Martinez"
+    ],
+    "StudentID": [
+      "202331999"
+    ],
+    "Age": [
+      "21"
+    ],
+    "CourseYearSection": [
+      "BSIT-2A"
+    ],
+    "Department": [
+      "Accountancy, Management, Technology"
+    ]
+  }
+}

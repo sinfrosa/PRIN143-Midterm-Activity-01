@@ -1,0 +1,22 @@
+{
+  "Product": {
+    "ProductName": [
+      "Chocolate Bar"
+    ],
+    "ProductID": [
+      "12345"
+    ],
+    "Price": [
+      "80.99"
+    ],
+    "Description": [
+      "Delicious milk chocolate bar with a smooth texture."
+    ],
+    "Category": [
+      "Confectionery"
+    ],
+    "Stock": [
+      "100"
+    ]
+  }
+}

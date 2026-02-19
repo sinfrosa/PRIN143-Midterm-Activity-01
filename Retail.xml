@@ -1,0 +1,8 @@
+<Product>
+    <ProductName>Chocolate Bar</ProductName>
+    <ProductID>12345</ProductID>
+    <Price>80.99</Price>
+    <Description>Delicious milk chocolate bar with a smooth texture.</Description>
+    <Category>Confectionery</Category>
+    <Stock>100</Stock>
+    </Product>

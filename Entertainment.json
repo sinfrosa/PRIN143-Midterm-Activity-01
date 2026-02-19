@@ -1,0 +1,19 @@
+{
+  "Movie": {
+    "MovieName": [
+      "Charlie and the Chocolate Factory"
+    ],
+    "MovieID": [
+      "42678973"
+    ],
+    "Rating": [
+      "5.0/5.0"
+    ],
+    "Synopsis": [
+      "A whimsical tale about a young boy who wins a tour of Willy Wonka's chocolate factory."
+    ],
+    "Category": [
+      "Family"
+    ]
+  }
+}

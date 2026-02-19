@@ -1,0 +1,22 @@
+{
+  "Bank": {
+    "ClientName": [
+      "Clark Danielle Galvez"
+    ],
+    "ContactNo": [
+      "09123456789"
+    ],
+    "Date": [
+      "2025-04-05"
+    ],
+    "TransactionType": [
+      "Deposit"
+    ],
+    "Amount": [
+      "1,000,000,000.00"
+    ],
+    "ReferenceID": [
+      "9098761327"
+    ]
+  }
+}
